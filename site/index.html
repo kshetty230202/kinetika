@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinetika</title>
+    <link rel="stylesheet" href="product.css">
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Vega (render charts from the model’s spec) -->
+    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+    <nav class="nav-bar">
+        <div class="logo">
+            <a href="#">Kinetika</a>
+        </div>
+        <div class="about">
+            <a href="#">ABOUT</a>
+        </div>
+        <div class="contact">
+            <button class="contact-button">
+                <a href="#">STAY CONNECTED</a>
+            </button>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <h1 class="heading">
+            Visualize Data
+            <br>
+            Instantly
+        </h1>
+        <p id="p1">
+            Upload your data, describe what you want to see, and watch AI transform it into beautiful, insightful visualizations in seconds.
+        </p>
+
+        <!-- Upload -->
+        <label for="file-input">
+            <div class="upload-box">
+                <input type="file" id="file-input" hidden>
+                <div class="upload-icon"><ion-icon name="cloud-upload-outline"></ion-icon></div>
+                <div class="upload-text">
+                    <strong>
+                        Drop your data file here
+                    </strong>
+                    <p id="p2">
+                        or click to browse • CSV, Excel files supported
+                    </p>
+                </div>
+            </div>
+        </label>
+
+        <!-- <div id="file-preview"></div> -->
+        <!-- Prompt -->
+        <div class="text-bar">
+            <div class="text-bar-inner">
+                <input type="text" class="text-bar-input" placeholder="Ask Kinetika..." />
+                <button class="text-bar-icon">
+                    <ion-icon name="paper-plane-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Result Area -->
+    <div class="result-screen hidden">
+        <div id="chart" style="width:100%;max-width:960px;"></div>
+    </div>
+    
+    <!-- icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- gsap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.2/TweenMax.min.js"></script>
+    
+    <!-- App -->
+    <script src="product.js"></script>
+</body>
+</html>
